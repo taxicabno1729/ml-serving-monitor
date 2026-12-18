@@ -1,0 +1,38 @@
+{
+  "model": {
+    "model_version": "v1.0.0",
+    "trained_on": "2026-12-18",
+    "model_type": "logistic_regression_l2",
+    "n_features": 61,
+    "threshold": 0.23,
+    "n_train": 699,
+    "n_val": 151,
+    "n_test": 150,
+    "auc_val": 0.7497,
+    "auc_test": 0.8432,
+    "test_precision": 0.5652,
+    "test_recall": 0.8667,
+    "test_f1": 0.6842,
+    "test_tp": 39,
+    "test_fp": 30,
+    "test_fn": 6,
+    "brier_test": 0.143,
+    "ece_test": 0.0847
+  },
+  "latency": {
+    "n_requests": 500,
+    "p50_ms": 13.065,
+    "p95_ms": 54.577,
+    "p99_ms": 143.786,
+    "mean_ms": 20.397,
+    "note": "in-process TestClient timing; includes JSON parsing and SQLite logging"
+  },
+  "drift_baseline": {
+    "window": "held-out test split",
+    "n": 150,
+    "threshold": 0.2,
+    "max_psi": 0.0983,
+    "alert": false,
+    "alerts": []
+  }
+}
