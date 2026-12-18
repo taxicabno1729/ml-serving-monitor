@@ -28,7 +28,7 @@ Most portfolios stop at "I trained a model". This one is the other half: a model
 
 | Metric | Value |
 |---|---|
-| Test AUC | **0.843** (val AUC 0.750 — n = 150, noisy) |
+| Test AUC | **0.843** (val AUC 0.750 — n = 151, noisy) |
 | Threshold | 0.23 (max F1 on validation) |
 | Test precision / recall / F1 | 0.565 / 0.867 / 0.684 |
 | Brier / ECE (10 bins) | 0.143 / 0.085 |
