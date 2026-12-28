@@ -2,6 +2,7 @@ services:
   - type: web
     name: ml-serving-monitor
     env: docker
+    plan: free
     repo: https://github.com/taxicabno1729/ml-serving-monitor
     branch: main
     dockerfilePath: ./Dockerfile
