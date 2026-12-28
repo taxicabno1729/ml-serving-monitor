@@ -4,6 +4,13 @@ Serve a credit-risk model behind FastAPI with request logging, PSI/KS drift moni
 
 Most portfolios stop at "I trained a model". This one is the other half: a model in a service, with the monitoring that tells you when its inputs have moved.
 
+## Live demo
+
+- **Swagger UI:** https://ml-serving-monitor.onrender.com/docs
+- **Health:** https://ml-serving-monitor.onrender.com/health
+
+Hosted on Render's free plan; the service sleeps when idle (first load 30–60 s), its SQLite request/drift history is ephemeral, and there is no root page — use `/docs`.
+
 ## What runs
 
 | Piece | Where |
